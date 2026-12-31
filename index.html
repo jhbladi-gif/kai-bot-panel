@@ -4,583 +4,391 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#09090d">
-<title>KAI BOT | IMVU Games & More</title>
+<meta name="theme-color" content="#090909">
+<title>KAI BOT | Official Website</title>
+
 <style>
 :root {
-  --red:#ff183b;
-  --red2:#a90020;
-  --bg:#08080d;
-  --panel:#111117;
-  --white:#f6f4fa;
-  --muted:#aaa8b5;
-  --line:rgba(255,35,65,.55);
+  --red:#f02032;
+  --dark:#090909;
+  --panel:#151515;
+  --silver:#c9c9c9;
+  --muted:#929292;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
- background:var(--bg);color:var(--white);
- font-family:Arial,Helvetica,sans-serif;
- overflow-x:hidden;
+  background:var(--dark);
+  color:white;
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.6;
 }
-button,input{font:inherit}
 a{color:inherit;text-decoration:none}
-button{cursor:pointer}
 header{
- position:sticky;top:0;z-index:20;
- display:flex;align-items:center;justify-content:space-between;
- gap:20px;padding:15px 5%;
- background:rgba(8,8,13,.94);
- border-bottom:1px solid var(--line);
- backdrop-filter:blur(15px);
+  position:sticky;top:0;z-index:10;
+  background:rgba(8,8,8,.94);
+  border-bottom:1px solid #292929;
+  backdrop-filter:blur(12px);
 }
-.logo{font-size:29px;font-weight:1000;font-style:italic;letter-spacing:-2px}
+.nav{
+  max-width:1150px;margin:auto;padding:15px 20px;
+  display:flex;justify-content:space-between;
+  align-items:center;gap:15px;flex-wrap:wrap;
+}
+.logo{font-size:22px;font-weight:900;letter-spacing:2px}
 .logo span{color:var(--red)}
-.logo small{display:block;font-size:9px;letter-spacing:3px;color:#aaa;text-align:center}
-nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
-nav a{font-size:13px;color:#ddd;transition:.2s}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{font-size:12px;color:#bbb;transition:.2s}
 nav a:hover{color:var(--red)}
-select,.language-select{
- background:#15151c;color:white;border:1px solid #555;
- padding:10px;border-radius:20px;
+select{
+  background:#181818;color:white;border:1px solid #444;
+  padding:9px;border-radius:8px;
 }
-.menu-btn{display:none;background:none;border:0;color:white;font-size:25px}
+section{
+  max-width:1100px;margin:auto;padding:75px 22px;
+  scroll-margin-top:80px;
+}
 .hero{
- min-height:480px;padding:75px 8%;
- display:flex;align-items:center;justify-content:space-between;
- gap:35px;position:relative;overflow:hidden;
- background:
- radial-gradient(ellipse at 80% 50%,rgba(255,0,45,.2),transparent 45%),
- linear-gradient(120deg,#09090e,#160911 60%,#09090e);
- border-bottom:1px solid var(--line);
+  min-height:590px;display:flex;align-items:center;
+  justify-content:center;text-align:center;
+  background:radial-gradient(ellipse at center,#351016 0%,#100b0c 38%,#090909 75%);
 }
-.hero:before{
- content:"";position:absolute;inset:0;pointer-events:none;
- background:repeating-linear-gradient(135deg,transparent 0 70px,rgba(255,20,55,.025) 71px 72px);
-}
-.hero-content{position:relative;z-index:1;max-width:600px}
-.eyebrow{color:var(--red);font-weight:bold;letter-spacing:3px;font-size:12px}
-h1{font-size:clamp(48px,8vw,88px);line-height:.95;margin:18px 0}
-h1 span{color:var(--red)}
-.hero p{color:#c8c5ce;line-height:1.7;max-width:520px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero h1{font-size:clamp(42px,8vw,78px);line-height:1.1}
+.red{color:var(--red)}
+.subtitle{color:#aaa;margin:18px auto;max-width:600px}
+.eyebrow{color:var(--red);letter-spacing:4px;font-size:12px}
 .btn{
- display:inline-block;border:1px solid var(--red);
- border-radius:30px;padding:13px 22px;
- background:linear-gradient(110deg,#ff173e,#9b001f);
- color:white;font-weight:bold;box-shadow:0 0 18px #ff173e55;
- transition:.2s;
+  display:inline-block;padding:13px 21px;border-radius:9px;
+  background:var(--red);color:white;font-weight:bold;
+  margin:8px 5px;transition:.2s;border:1px solid var(--red);
 }
-.btn:hover{transform:translateY(-3px);box-shadow:0 0 25px #ff173e99}
-.btn.secondary{background:#111117;border-color:#777;box-shadow:none}
-.mascot-wrap{position:relative;z-index:1;text-align:center;min-width:220px}
-.mascot{
- width:210px;height:210px;margin:auto;
- border-radius:45%;display:grid;place-items:center;
- font-size:110px;
- background:radial-gradient(circle,#29202b,#0a0a10 68%);
- border:2px solid var(--red);
- box-shadow:0 0 35px #ff174455,inset 0 0 30px #ff174422;
- animation:float 3s ease-in-out infinite;
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 22px #f0203260}
+.btn.secondary{background:transparent;border-color:#555}
+h2{font-size:32px;margin-bottom:12px}
+.section-intro{color:var(--muted);margin-bottom:28px}
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:17px;margin-top:25px;
 }
-@keyframes float{50%{transform:translateY(-12px)}}
-.speech{
- margin-top:20px;background:#19151e;border:1px solid var(--red);
- border-radius:16px;padding:12px 18px;display:inline-block;
+.card{
+  background:linear-gradient(145deg,#191919,#101010);
+  border:1px solid #303030;border-radius:15px;padding:23px;
+  transition:.25s;
 }
-.speech strong{color:#ff526c}
-section{padding:55px 6%;scroll-margin-top:85px}
-.section-title{font-size:28px;margin-bottom:10px}
-.section-sub{color:var(--muted);margin-bottom:25px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.panel{
- background:linear-gradient(145deg,#15151c,#0d0d12);
- border:1px solid var(--line);border-radius:18px;
- padding:23px;box-shadow:0 10px 30px #0005;
-}
-.panel h3{font-size:19px;margin-bottom:12px}
-.panel p{color:#c2bfca;line-height:1.6;font-size:14px}
-.panel-icon{font-size:27px;margin-bottom:12px}
-.room-panel{
- border:1px solid var(--red);
- box-shadow:0 0 25px #ff173e22;
-}
-.tabs{display:flex;gap:8px;margin:18px 0 12px;flex-wrap:wrap}
-.tab{
- padding:10px 15px;border-radius:10px;
- border:1px solid #555;background:#17171d;color:white;
-}
-.tab.active{background:#b90029;border-color:var(--red)}
-.room-input{
- width:100%;padding:15px;border-radius:10px;
- background:#08080d;color:white;border:1px solid #666;
- outline:none;margin-bottom:13px;
-}
-.room-input:focus{border-color:var(--red)}
-.result{font-size:13px;color:#aaa;margin-top:12px;min-height:20px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.game{
- background:#13131a;border:1px solid #39313b;
- border-radius:15px;padding:20px;text-align:center;
- transition:.2s;
-}
-.game:hover{border-color:var(--red);transform:translateY(-4px)}
-.game .emoji{font-size:38px;margin-bottom:12px}
-.game h3{margin-bottom:8px}
-.game p{font-size:13px;color:var(--muted);line-height:1.5}
-.command-search{
- width:100%;padding:14px;border-radius:12px;
- background:#08080d;border:1px solid #555;color:white;
- margin:15px 0 20px;
-}
-.command-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card:hover{border-color:var(--red);transform:translateY(-4px)}
+.card h3{margin-bottom:9px;color:#fff}
+.card p{color:#aaa;font-size:14px}
+.tag{color:var(--red);font-size:11px;letter-spacing:2px}
 .command{
- background:#191920;border:1px solid #292932;
- border-radius:10px;padding:12px;
- display:flex;gap:12px;align-items:center;
+  display:flex;justify-content:space-between;gap:12px;
+  border-bottom:1px solid #292929;padding:13px 4px;
+  flex-wrap:wrap;
 }
-.command code{color:#ff5870;font-weight:bold}
-.command span{font-size:13px;color:#ccc}
-.languages{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
-.lang{
- flex:1;min-width:90px;padding:15px 8px;
- background:#181820;border:1px solid #333;
- color:white;border-radius:12px;
+.command code{color:#ff5967;font-size:14px}
+.command span{color:#aaa;font-size:13px}
+.robot-area{
+  display:flex;align-items:center;justify-content:center;
+  gap:25px;flex-wrap:wrap;margin-top:25px;
 }
-.lang:hover,.lang.active{border-color:var(--red);background:#271018}
-.lang span{display:block;font-size:27px;margin-bottom:8px}
-.status{display:flex;align-items:center;gap:10px;color:#ffd46a}
-.dot{width:10px;height:10px;border-radius:50%;background:#f4bd43}
-.contact{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.contact strong{color:white;font-size:20px}
-.copy{
- border:1px solid var(--red);background:#211018;
- color:white;border-radius:10px;padding:10px 15px;
+.robot{
+  width:155px;height:155px;position:relative;
+  background:linear-gradient(145deg,#ddd,#777);
+  border:5px solid #eee;border-radius:35px;
+  box-shadow:0 0 35px #f0203250;
+  animation:float 3s ease-in-out infinite;
+}
+.robot:before{
+  content:"";position:absolute;top:42px;left:23px;
+  width:99px;height:47px;border-radius:13px;
+  background:#090909;border:2px solid #333;
+}
+.robot:after{
+  content:"";position:absolute;top:57px;left:39px;
+  width:16px;height:13px;border-radius:50%;
+  background:#ff2439;box-shadow:48px 0 #ff2439,0 0 12px #ff2439;
+}
+.antenna{
+  position:absolute;width:7px;height:25px;
+  background:#aaa;top:-28px;left:69px;
+}
+.antenna:after{
+  content:"";position:absolute;top:-8px;left:-5px;
+  width:17px;height:17px;border-radius:50%;background:var(--red);
+}
+.robot-text{
+  max-width:480px;background:#171717;border:1px solid #393939;
+  border-left:3px solid var(--red);border-radius:12px;
+  padding:22px;color:#ccc;
+}
+.robot-text strong{color:white}
+.status-dot{
+  display:inline-block;width:9px;height:9px;border-radius:50%;
+  background:#e5b23b;margin-right:7px;
 }
 footer{
- border-top:1px solid var(--line);padding:25px 6%;
- display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;
- color:#999;font-size:12px;
+  text-align:center;padding:35px 15px;border-top:1px solid #292929;
+  color:#777;font-size:12px;
 }
-footer b{color:var(--red)}
-@media(max-width:760px){
- header{padding:13px 5%}
- nav{display:none;position:absolute;top:65px;left:0;right:0;
- background:#101016;padding:20px;flex-direction:column;align-items:flex-start;
- border-bottom:1px solid var(--line)}
- nav.open{display:flex}
- .menu-btn{display:block}
- .hero{padding:55px 7%;flex-direction:column;text-align:center}
- .hero p{margin:auto}
- .actions{justify-content:center}
- .mascot{width:165px;height:165px;font-size:85px}
- .grid{grid-template-columns:1fr}
- .cards{grid-template-columns:1fr 1fr}
- .command-list{grid-template-columns:1fr}
- section{padding:42px 5%}
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-10px)}
 }
-@media(max-width:390px){.cards{grid-template-columns:1fr}}
+@media(max-width:600px){
+  .nav{justify-content:center}
+  nav{justify-content:center;gap:11px}
+  nav a{font-size:11px}
+  section{padding:55px 18px}
+}
 </style>
 </head>
-<body>
 
+<body>
 <header>
- <a class="logo" href="#inicio">KAI <span>BOT</span><small>IMVU · GAMES · MORE</small></a>
- <nav id="nav">
-  <a href="#inicio" data-i="home">Inicio</a>
-  <a href="#sobre" data-i="about">Sobre KAI</a>
-  <a href="#juegos" data-i="games">Juegos</a>
-  <a href="#comandos" data-i="commands">Comandos</a>
-  <a href="#idiomas" data-i="languages">Idiomas</a>
-  <a href="#estado" data-i="status">Estado</a>
-  <a href="#ayuda" data-i="help">Ayuda</a>
- </nav>
- <div style="display:flex;gap:10px;align-items:center">
-  <select id="languageSelect" aria-label="Idioma">
-   <option value="es">🇪🇸 Español</option>
-   <option value="en">🇺🇸 English</option>
-   <option value="pt">🇧🇷 Português</option>
-   <option value="fr">🇫🇷 Français</option>
-   <option value="de">🇩🇪 Deutsch</option>
-   <option value="it">🇮🇹 Italiano</option>
-  </select>
-  <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
- </div>
+  <div class="nav">
+    <div class="logo">KAI <span>BOT</span></div>
+    <nav>
+      <a href="#inicio" data-i="navHome">Inicio</a>
+      <a href="#sobre" data-i="navAbout">Sobre KAI</a>
+      <a href="#juegos" data-i="navGames">Juegos</a>
+      <a href="#comandos" data-i="navCommands">Comandos</a>
+      <a href="#estado" data-i="navStatus">Estado</a>
+      <a href="#ayuda" data-i="navHelp">Ayuda</a>
+    </nav>
+    <select id="language" aria-label="Language">
+      <option value="es">Español</option>
+      <option value="en">English</option>
+      <option value="pt">Português</option>
+      <option value="fr">Français</option>
+      <option value="de">Deutsch</option>
+      <option value="it">Italiano</option>
+    </select>
+  </div>
 </header>
 
 <main>
 <section class="hero" id="inicio">
- <div class="hero-content">
-  <div class="eyebrow" data-i="welcome">BIENVENIDO A</div>
-  <h1>KAI <span>BOT</span></h1>
-  <h2 data-i="tagline">Tu bot favorito de IMVU</h2>
-  <p data-i="intro">Juega, conéctate y disfruta de una experiencia única. Bienvenidas, juegos y entretenimiento para darle vida a tu sala.</p>
-  <div class="actions">
-   <a class="btn" href="#juegos" data-i="explore">🎮 Explorar juegos</a>
-   <a class="btn secondary" href="#comandos" data-i="seecommands">⌘ Ver comandos</a>
+  <div>
+    <div class="eyebrow" data-i="heroEyebrow">SISTEMA OFICIAL</div>
+    <h1>KAI <span class="red">BOT</span></h1>
+    <p class="subtitle" data-i="heroText">
+      Tu compañero de entretenimiento para IMVU.
+      Juegos, diversión y momentos inolvidables.
+    </p>
+    <a class="btn" href="#juegos" data-i="explore">Explorar KAI</a>
+    <a class="btn secondary" href="https://www.imvu.com/next/av/kaixbot/" target="_blank" rel="noopener" data-i="addFriend">Añadir como amigo</a>
   </div>
- </div>
- <div class="mascot-wrap">
-  <div class="mascot">🤖</div>
-  <div class="speech"><strong>KAI:</strong> <span data-i="hello">¡Hola! Soy KAI. ¿Listos para jugar?</span></div>
- </div>
 </section>
 
 <section id="sobre">
- <div class="grid">
-  <div class="panel">
-   <div class="panel-icon">👑</div>
-   <h2 class="section-title" data-i="what">¿Qué es KAI BOT?</h2>
-   <p data-i="abouttext">KAI BOT es un bot de entretenimiento para IMVU, pensado para darle vida a las salas con bienvenidas, juegos, dinámicas y momentos divertidos.</p>
+  <div class="eyebrow">01 / KAI BOT</div>
+  <h2 data-i="aboutTitle">Conoce a KAI</h2>
+  <p class="section-intro" data-i="aboutText">
+    Un bot diseñado para llevar entretenimiento y diversión a las salas de IMVU.
+  </p>
+  <div class="robot-area">
+    <div class="robot"><div class="antenna"></div></div>
+    <div class="robot-text">
+      <strong data-i="robotHello">¡Hola! Soy KAI BOT.</strong>
+      <p data-i="robotText">
+        Estoy aquí para explicarte cómo funciona esta página.
+        Explora las secciones, descubre los juegos y conoce mis comandos.
+      </p>
+    </div>
   </div>
-  <div class="panel">
-   <div class="panel-icon">✨</div>
-   <h3 data-i="mascottitle">¡Tu compañero de sala!</h3>
-   <p data-i="mascottext">KAI es la mascota del proyecto. Te orienta por la página y te acompaña a descubrir las funciones y juegos disponibles.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">01</span><h3 data-i="feature1">Entretenimiento</h3><p data-i="feature1Text">Juegos y actividades para compartir.</p></div>
+    <div class="card"><span class="tag">02</span><h3 data-i="feature2">Diversión</h3><p data-i="feature2Text">Momentos para disfrutar con otros usuarios.</p></div>
+    <div class="card"><span class="tag">03</span><h3 data-i="feature3">Sencillez</h3><p data-i="feature3Text">Comandos fáciles de recordar y utilizar.</p></div>
   </div>
- </div>
-</section>
-
-<section id="anadir">
- <div class="panel room-panel">
-  <div class="panel-icon">➕</div>
-  <h2 class="section-title" data-i="addbot">Añadir bot a tu sala</h2>
-  <p data-i="roomdesc">Introduce el código de tu sala o pega el enlace completo de IMVU.</p>
-  <div class="tabs">
-   <button class="tab active" id="codeTab" type="button" data-i="roomcode"># Código de sala</button>
-   <button class="tab" id="linkTab" type="button" data-i="roomlink">🔗 Enlace completo</button>
-  </div>
-  <input class="room-input" id="roomInput" placeholder="Ej: 383447211-1" autocomplete="off">
-  <button class="btn" id="connectBtn" type="button" data-i="connect">🚀 Conectar sala</button>
-  <p class="result" id="roomResult" aria-live="polite" data-i="roomhint">Acepta códigos y enlaces de salas de IMVU.</p>
-  <p class="result" data-i="roomnote">La conexión real se habilitará cuando el servicio del bot esté integrado.</p>
- </div>
 </section>
 
 <section id="juegos">
- <h2 class="section-title" data-i="ourgames">🎮 Nuestros juegos</h2>
- <p class="section-sub" data-i="gamesdesc">Diversión, retos y dinámicas para compartir en tu sala.</p>
- <div class="cards">
-  <article class="game"><div class="emoji">🧠</div><h3 data-i="trivia">Trivia</h3><p data-i="triviadesc">Pon a prueba tus conocimientos con preguntas variadas.</p></article>
-  <article class="game"><div class="emoji">😄</div><h3 data-i="emojis">Adivina el emoji</h3><p data-i="emojidesc">Descifra palabras y situaciones usando emojis.</p></article>
-  <article class="game"><div class="emoji">❓</div><h3 data-i="riddles">Adivinanzas</h3><p data-i="riddlesdesc">Resuelve acertijos y demuestra tu ingenio.</p></article>
-  <article class="game"><div class="emoji">🎲</div><h3 data-i="dice">Dados</h3><p data-i="dicedesc">Dinámicas y resultados aleatorios para jugar.</p></article>
-  <article class="game"><div class="emoji">🎯</div><h3 data-i="challenges">Retos</h3><p data-i="challengesdesc">Participa en desafíos divertidos y aptos para todos.</p></article>
-  <article class="game"><div class="emoji">🏆</div><h3 data-i="ranking">Ranking</h3><p data-i="rankingdesc">Consulta los puntos y posiciones de los jugadores.</p></article>
- </div>
+  <div class="eyebrow">02 / ENTERTAINMENT</div>
+  <h2 data-i="gamesTitle">Zona de juegos</h2>
+  <p class="section-intro" data-i="gamesIntro">Descubre las actividades de KAI BOT.</p>
+  <div class="grid">
+    <div class="card"><h3 data-i="game1">Trivia</h3><p data-i="game1Text">Pon a prueba tus conocimientos.</p></div>
+    <div class="card"><h3 data-i="game2">Adivinanzas</h3><p data-i="game2Text">Resuelve preguntas y acertijos.</p></div>
+    <div class="card"><h3 data-i="game3">Dados</h3><p data-i="game3Text">Deja que el azar decida.</p></div>
+    <div class="card"><h3 data-i="game4">La botella</h3><p data-i="game4Text">Una dinámica de preguntas y retos divertidos.</p></div>
+    <div class="card"><h3 data-i="game5">¿Quién?</h3><p data-i="game5Text">Juega a descubrir quién encaja con cada pregunta.</p></div>
+    <div class="card"><h3 data-i="game6">Ranking</h3><p data-i="game6Text">Descubre las posiciones de los participantes.</p></div>
+    <div class="card"><h3 data-i="game7">Número</h3><p data-i="game7Text">Prueba tu suerte con números.</p></div>
+    <div class="card"><h3 data-i="game8">Emojis</h3><p data-i="game8Text">Diversión con retos de emojis.</p></div>
+  </div>
 </section>
 
 <section id="comandos">
- <h2 class="section-title" data-i="botcommands">⌘ Comandos del bot</h2>
- <p class="section-sub" data-i="commandsdesc">Funciones de bienvenida, juegos y entretenimiento.</p>
- <input class="command-search" id="commandSearch" placeholder="🔎 Buscar un comando..." aria-label="Buscar comando">
- <div class="command-list" id="commandList">
-  <div class="command"><code>!help</code><span data-i="c_help">Ver la ayuda y los comandos.</span></div>
-  <div class="command"><code>!bienvenida</code><span data-i="c_welcome">Consultar el mensaje de bienvenida.</span></div>
-  <div class="command"><code>!trivia</code><span data-i="c_trivia">Iniciar una ronda de preguntas.</span></div>
-  <div class="command"><code>!emojis</code><span data-i="c_emojis">Jugar a adivinar los emojis.</span></div>
-  <div class="command"><code>!adivinanzas</code><span data-i="c_riddles">Resolver una adivinanza.</span></div>
-  <div class="command"><code>!botella</code><span data-i="c_bottle">Iniciar una dinámica de preguntas y retos.</span></div>
-  <div class="command"><code>!dados</code><span data-i="c_dice">Lanzar los dados.</span></div>
-  <div class="command"><code>!quien</code><span data-i="c_who">Elegir a alguien al azar.</span></div>
-  <div class="command"><code>!numero</code><span data-i="c_number">Jugar a adivinar un número.</span></div>
-  <div class="command"><code>!suerte</code><span data-i="c_luck">Probar una dinámica de suerte.</span></div>
-  <div class="command"><code>!ranking</code><span data-i="c_ranking">Consultar la clasificación.</span></div>
- </div>
+  <div class="eyebrow">03 / COMMANDS</div>
+  <h2 data-i="commandsTitle">Comandos de KAI</h2>
+  <p class="section-intro" data-i="commandsIntro">Consulta los comandos disponibles en el sistema.</p>
+  <div class="card">
+    <div class="command"><code>!help</code><span data-i="cmd1">Mostrar ayuda y comandos.</span></div>
+    <div class="command"><code>!trivia</code><span data-i="cmd2">Iniciar una trivia.</span></div>
+    <div class="command"><code>!riddle</code><span data-i="cmd3">Lanzar una adivinanza.</span></div>
+    <div class="command"><code>!dice</code><span data-i="cmd4">Lanzar los dados.</span></div>
+    <div class="command"><code>!bottle</code><span data-i="cmd5">Iniciar el juego de la botella.</span></div>
+    <div class="command"><code>!who</code><span data-i="cmd6">Iniciar una dinámica de quién.</span></div>
+    <div class="command"><code>!number</code><span data-i="cmd7">Jugar con números.</span></div>
+    <div class="command"><code>!luck</code><span data-i="cmd8">Probar tu suerte.</span></div>
+    <div class="command"><code>!ranking</code><span data-i="cmd9">Consultar el ranking.</span></div>
+  </div>
+  <p class="section-intro" style="margin-top:15px" data-i="commandNote">
+    Los comandos mostrados son informativos y deben estar configurados en el bot para funcionar.
+  </p>
 </section>
 
-<section id="idiomas">
- <h2 class="section-title" data-i="availablelanguages">🌐 Idiomas disponibles</h2>
- <p class="section-sub" data-i="choose">Selecciona tu idioma para cambiar los textos de la página.</p>
- <div class="languages">
-  <button class="lang active" data-lang="es"><span>🇪🇸</span>Español</button>
-  <button class="lang" data-lang="en"><span>🇺🇸</span>English</button>
-  <button class="lang" data-lang="pt"><span>🇧🇷</span>Português</button>
-  <button class="lang" data-lang="fr"><span>🇫🇷</span>Français</button>
-  <button class="lang" data-lang="de"><span>🇩🇪</span>Deutsch</button>
-  <button class="lang" data-lang="it"><span>🇮🇹</span>Italiano</button>
- </div>
+<section id="idioma">
+  <div class="eyebrow">04 / LANGUAGE</div>
+  <h2 data-i="languageTitle">Tu idioma, tu experiencia</h2>
+  <p class="section-intro" data-i="languageText">
+    Cambia el idioma de la página desde el selector superior.
+  </p>
+  <div class="grid">
+    <div class="card">🇪🇸 Español</div>
+    <div class="card">🇺🇸 English</div>
+    <div class="card">🇧🇷 Português</div>
+    <div class="card">🇫🇷 Français</div>
+    <div class="card">🇩🇪 Deutsch</div>
+    <div class="card">🇮🇹 Italiano</div>
+  </div>
 </section>
 
 <section id="estado">
- <div class="panel">
-  <h2 class="section-title" data-i="botstatus">📡 Estado del proyecto</h2>
-  <div class="status"><span class="dot"></span><strong data-i="development">Bot en desarrollo</strong></div>
-  <p style="margin-top:12px" data-i="statusdesc">La página está publicada. La conexión y las funciones del bot se habilitarán cuando terminemos su integración.</p>
- </div>
+  <div class="eyebrow">05 / SYSTEM</div>
+  <h2 data-i="statusTitle">Estado del sistema</h2>
+  <div class="card">
+    <p><span class="status-dot"></span><strong data-i="webStatus">Página web disponible</strong></p>
+    <p style="margin-top:10px;color:#999" data-i="statusNote">
+      El estado de conexión del bot en IMVU no se verifica desde esta página.
+    </p>
+  </div>
 </section>
 
 <section id="ayuda">
- <div class="panel contact">
-  <div>
-   <h2 class="section-title" data-i="needhelp">🎧 ¿Necesitas ayuda?</h2>
-   <p data-i="contactdesc">Para consultas sobre KAI BOT, puedes contactar al responsable por Discord.</p>
-   <p style="margin-top:15px"><strong>Discord: luis.vu34</strong></p>
+  <div class="eyebrow">06 / SUPPORT</div>
+  <h2 data-i="helpTitle">Centro de ayuda</h2>
+  <p class="section-intro" data-i="helpText">
+    ¿Tienes alguna pregunta o necesitas ayuda con KAI BOT?
+  </p>
+  <div class="card">
+    <h3 data-i="contactTitle">Contacto</h3>
+    <p data-i="contactText">Puedes contactar con el administrador.</p>
+    <a class="btn" href="https://www.imvu.com/next/av/luis.vu34/" target="_blank" rel="noopener">luis.vu34</a>
   </div>
-  <button class="copy" id="copyDiscord" type="button" data-i="copyuser">📋 Copiar usuario</button>
- </div>
+</section>
+
+<section id="amigo">
+  <div class="eyebrow">07 / IMVU</div>
+  <h2 data-i="friendTitle">Añadir bot como amigo</h2>
+  <p class="section-intro" data-i="friendText">
+    Visita el perfil oficial de KAI BOT en IMVU y envíale una solicitud de amistad.
+  </p>
+  <a class="btn" href="https://www.imvu.com/next/av/kaixbot/" target="_blank" rel="noopener" data-i="friendButton">Visitar perfil de KAI BOT</a>
+</section>
+
+<section id="discord">
+  <div class="eyebrow">08 / COMMUNITY</div>
+  <h2>Discord</h2>
+  <p class="section-intro" data-i="discordText">
+    Únete a nuestra comunidad y mantente al tanto de las novedades.
+  </p>
+  <a class="btn" href="https://discord.gg/DVP4PcdxA" target="_blank" rel="noopener" data-i="discordButton">Unirse al Discord</a>
 </section>
 </main>
 
 <footer>
- <div class="logo">KAI <span>BOT</span><small>IMVU · GAMES · MORE</small></div>
- <p>© 2026 KAI BOT. <span data-i="rights">Todos los derechos reservados.</span></p>
- <p data-i="community">Creado para la comunidad de IMVU ❤️</p>
+  <div class="logo">KAI <span>BOT</span></div>
+  <p>© 2026 KAI BOT. <span data-i="footerText">Todos los derechos reservados.</span></p>
+  <p data-i="footerNote">Proyecto independiente para entretenimiento en IMVU.</p>
 </footer>
 
 <script>
 const translations = {
 es:{
-home:"Inicio",about:"Sobre KAI",games:"Juegos",commands:"Comandos",languages:"Idiomas",status:"Estado",help:"Ayuda",
-welcome:"BIENVENIDO A",tagline:"Tu bot favorito de IMVU",
-intro:"Juega, conéctate y disfruta de una experiencia única. Bienvenidas, juegos y entretenimiento para darle vida a tu sala.",
-explore:"🎮 Explorar juegos",seecommands:"⌘ Ver comandos",hello:"¡Hola! Soy KAI. ¿Listos para jugar?",
-what:"¿Qué es KAI BOT?",abouttext:"KAI BOT es un bot de entretenimiento para IMVU, pensado para darle vida a las salas con bienvenidas, juegos, dinámicas y momentos divertidos.",
-mascottitle:"¡Tu compañero de sala!",mascottext:"KAI es la mascota del proyecto. Te orienta por la página y te acompaña a descubrir las funciones y juegos disponibles.",
-addbot:"Añadir bot a tu sala",roomdesc:"Introduce el código de tu sala o pega el enlace completo de IMVU.",
-roomcode:"# Código de sala",roomlink:"🔗 Enlace completo",connect:"🚀 Conectar sala",
-roomhint:"Acepta códigos y enlaces de salas de IMVU.",roomnote:"La conexión real se habilitará cuando el servicio del bot esté integrado.",
-ourgames:"🎮 Nuestros juegos",gamesdesc:"Diversión, retos y dinámicas para compartir en tu sala.",
-trivia:"Trivia",triviadesc:"Pon a prueba tus conocimientos con preguntas variadas.",
-emojis:"Adivina el emoji",emojidesc:"Descifra palabras y situaciones usando emojis.",
-riddles:"Adivinanzas",riddlesdesc:"Resuelve acertijos y demuestra tu ingenio.",
-dice:"Dados",dicedesc:"Dinámicas y resultados aleatorios para jugar.",
-challenges:"Retos",challengesdesc:"Participa en desafíos divertidos y aptos para todos.",
-ranking:"Ranking",rankingdesc:"Consulta los puntos y posiciones de los jugadores.",
-botcommands:"⌘ Comandos del bot",commandsdesc:"Funciones de bienvenida, juegos y entretenimiento.",
-c_help:"Ver la ayuda y los comandos.",c_welcome:"Consultar el mensaje de bienvenida.",
-c_trivia:"Iniciar una ronda de preguntas.",c_emojis:"Jugar a adivinar los emojis.",
-c_riddles:"Resolver una adivinanza.",c_bottle:"Iniciar una dinámica de preguntas y retos.",
-c_dice:"Lanzar los dados.",c_who:"Elegir a alguien al azar.",
-c_number:"Jugar a adivinar un número.",c_luck:"Probar una dinámica de suerte.",
-c_ranking:"Consultar la clasificación.",
-availablelanguages:"🌐 Idiomas disponibles",choose:"Selecciona tu idioma para cambiar los textos de la página.",
-botstatus:"📡 Estado del proyecto",development:"Bot en desarrollo",
-statusdesc:"La página está publicada. La conexión y las funciones del bot se habilitarán cuando terminemos su integración.",
-needhelp:"🎧 ¿Necesitas ayuda?",contactdesc:"Para consultas sobre KAI BOT, puedes contactar al responsable por Discord.",
-copyuser:"📋 Copiar usuario",rights:"Todos los derechos reservados.",community:"Creado para la comunidad de IMVU ❤️"
+navHome:"Inicio",navAbout:"Sobre KAI",navGames:"Juegos",navCommands:"Comandos",navStatus:"Estado",navHelp:"Ayuda",
+heroEyebrow:"SISTEMA OFICIAL",heroText:"Tu compañero de entretenimiento para IMVU. Juegos, diversión y momentos inolvidables.",
+explore:"Explorar KAI",addFriend:"Añadir como amigo",aboutTitle:"Conoce a KAI",
+aboutText:"Un bot diseñado para llevar entretenimiento y diversión a las salas de IMVU.",
+robotHello:"¡Hola! Soy KAI BOT.",robotText:"Estoy aquí para explicarte cómo funciona esta página. Explora las secciones, descubre los juegos y conoce mis comandos.",
+feature1:"Entretenimiento",feature1Text:"Juegos y actividades para compartir.",feature2:"Diversión",feature2Text:"Momentos para disfrutar con otros usuarios.",feature3:"Sencillez",feature3Text:"Comandos fáciles de recordar y utilizar.",
+gamesTitle:"Zona de juegos",gamesIntro:"Descubre las actividades de KAI BOT.",game1:"Trivia",game1Text:"Pon a prueba tus conocimientos.",game2:"Adivinanzas",game2Text:"Resuelve preguntas y acertijos.",game3:"Dados",game3Text:"Deja que el azar decida.",game4:"La botella",game4Text:"Una dinámica de preguntas y retos divertidos.",game5:"¿Quién?",game5Text:"Juega a descubrir quién encaja con cada pregunta.",game6:"Ranking",game6Text:"Descubre las posiciones de los participantes.",game7:"Número",game7Text:"Prueba tu suerte con números.",game8:"Emojis",game8Text:"Diversión con retos de emojis.",
+commandsTitle:"Comandos de KAI",commandsIntro:"Consulta los comandos disponibles en el sistema.",cmd1:"Mostrar ayuda y comandos.",cmd2:"Iniciar una trivia.",cmd3:"Lanzar una adivinanza.",cmd4:"Lanzar los dados.",cmd5:"Iniciar el juego de la botella.",cmd6:"Iniciar una dinámica de quién.",cmd7:"Jugar con números.",cmd8:"Probar tu suerte.",cmd9:"Consultar el ranking.",commandNote:"Los comandos mostrados son informativos y deben estar configurados en el bot para funcionar.",
+languageTitle:"Tu idioma, tu experiencia",languageText:"Cambia el idioma de la página desde el selector superior.",statusTitle:"Estado del sistema",webStatus:"Página web disponible",statusNote:"El estado de conexión del bot en IMVU no se verifica desde esta página.",
+helpTitle:"Centro de ayuda",helpText:"¿Tienes alguna pregunta o necesitas ayuda con KAI BOT?",contactTitle:"Contacto",contactText:"Puedes contactar con el administrador.",
+friendTitle:"Añadir bot como amigo",friendText:"Visita el perfil oficial de KAI BOT en IMVU y envíale una solicitud de amistad.",friendButton:"Visitar perfil de KAI BOT",
+discordText:"Únete a nuestra comunidad y mantente al tanto de las novedades.",discordButton:"Unirse al Discord",footerText:"Todos los derechos reservados.",footerNote:"Proyecto independiente para entretenimiento en IMVU."
 },
 en:{
-home:"Home",about:"About KAI",games:"Games",commands:"Commands",languages:"Languages",status:"Status",help:"Help",
-welcome:"WELCOME TO",tagline:"Your favorite IMVU bot",
-intro:"Play, connect and enjoy a unique experience. Greetings, games and entertainment to bring your room to life.",
-explore:"🎮 Explore games",seecommands:"⌘ View commands",hello:"Hi! I'm KAI. Ready to play?",
-what:"What is KAI BOT?",abouttext:"KAI BOT is an entertainment bot for IMVU, designed to bring rooms to life with greetings, games and fun activities.",
-mascottitle:"Your room companion!",mascottext:"KAI is the project's mascot. It guides you around the website and introduces the available features and games.",
-addbot:"Add bot to your room",roomdesc:"Enter your room code or paste the full IMVU link.",
-roomcode:"# Room code",roomlink:"🔗 Full link",connect:"🚀 Connect room",
-roomhint:"Accepts IMVU room codes and links.",roomnote:"Live connection will be enabled once the bot service is integrated.",
-ourgames:"🎮 Our games",gamesdesc:"Fun games and activities to enjoy in your room.",
-trivia:"Trivia",triviadesc:"Test your knowledge with varied questions.",
-emojis:"Guess the emoji",emojidesc:"Decode words and situations using emojis.",
-riddles:"Riddles",riddlesdesc:"Solve puzzles and show your skills.",
-dice:"Dice",dicedesc:"Random results and fun activities.",
-challenges:"Challenges",challengesdesc:"Take part in fun challenges for everyone.",
-ranking:"Leaderboard",rankingdesc:"Check player points and positions.",
-botcommands:"⌘ Bot commands",commandsdesc:"Greetings, games and entertainment features.",
-c_help:"View help and commands.",c_welcome:"Check the welcome message.",
-c_trivia:"Start a question round.",c_emojis:"Play the emoji guessing game.",
-c_riddles:"Solve a riddle.",c_bottle:"Start a questions and challenges game.",
-c_dice:"Roll the dice.",c_who:"Choose someone randomly.",
-c_number:"Play the number guessing game.",c_luck:"Try a luck activity.",
-c_ranking:"View the leaderboard.",
-availablelanguages:"🌐 Available languages",choose:"Choose a language to change the website text.",
-botstatus:"📡 Project status",development:"Bot in development",
-statusdesc:"The website is published. Bot connection and features will be enabled after integration.",
-needhelp:"🎧 Need help?",contactdesc:"For KAI BOT questions, contact the project owner on Discord.",
-copyuser:"📋 Copy username",rights:"All rights reserved.",community:"Made for the IMVU community ❤️"
+navHome:"Home",navAbout:"About KAI",navGames:"Games",navCommands:"Commands",navStatus:"Status",navHelp:"Help",
+heroEyebrow:"OFFICIAL SYSTEM",heroText:"Your entertainment companion for IMVU. Games, fun and unforgettable moments.",explore:"Explore KAI",addFriend:"Add as friend",aboutTitle:"Meet KAI",
+aboutText:"A bot designed to bring entertainment and fun to IMVU rooms.",robotHello:"Hello! I'm KAI BOT.",robotText:"I'm here to explain this website. Explore the sections, discover the games and learn my commands.",
+feature1:"Entertainment",feature1Text:"Games and activities to share.",feature2:"Fun",feature2Text:"Enjoyable moments with other users.",feature3:"Simplicity",feature3Text:"Easy commands to remember and use.",
+gamesTitle:"Games zone",gamesIntro:"Discover KAI BOT activities.",game1:"Trivia",game1Text:"Test your knowledge.",game2:"Riddles",game2Text:"Solve questions and puzzles.",game3:"Dice",game3Text:"Let chance decide.",game4:"Bottle game",game4Text:"A fun questions and challenges activity.",game5:"Who?",game5Text:"Discover who fits each question.",game6:"Ranking",game6Text:"See participant rankings.",game7:"Number",game7Text:"Try your luck with numbers.",game8:"Emojis",game8Text:"Fun emoji challenges.",
+commandsTitle:"KAI commands",commandsIntro:"Check the commands available in the system.",cmd1:"Show help and commands.",cmd2:"Start trivia.",cmd3:"Send a riddle.",cmd4:"Roll the dice.",cmd5:"Start the bottle game.",cmd6:"Start a who game.",cmd7:"Play with numbers.",cmd8:"Try your luck.",cmd9:"View the ranking.",commandNote:"These commands are informational and must be configured in the bot to work.",
+languageTitle:"Your language, your experience",languageText:"Change the page language using the selector above.",statusTitle:"System status",webStatus:"Website available",statusNote:"The bot's IMVU connection status is not verified by this page.",
+helpTitle:"Help center",helpText:"Have a question or need help with KAI BOT?",contactTitle:"Contact",contactText:"You can contact the administrator.",
+friendTitle:"Add bot as a friend",friendText:"Visit KAI BOT's official IMVU profile and send a friend request.",friendButton:"Visit KAI BOT profile",
+discordText:"Join our community and stay up to date.",discordButton:"Join Discord",footerText:"All rights reserved.",footerNote:"Independent entertainment project for IMVU."
 },
 pt:{
-home:"Início",about:"Sobre KAI",games:"Jogos",commands:"Comandos",languages:"Idiomas",status:"Estado",help:"Ajuda",
-welcome:"BEM-VINDO AO",tagline:"Seu bot favorito do IMVU",
-intro:"Jogue, conecte-se e aproveite uma experiência única. Boas-vindas, jogos e entretenimento para animar sua sala.",
-explore:"🎮 Explorar jogos",seecommands:"⌘ Ver comandos",hello:"Olá! Sou KAI. Vamos jogar?",
-what:"O que é KAI BOT?",abouttext:"KAI BOT é um bot de entretenimento para IMVU, criado para animar salas com boas-vindas, jogos e atividades divertidas.",
-mascottitle:"Seu companheiro de sala!",mascottext:"KAI é o mascote do projeto e ajuda você a conhecer o site, os recursos e os jogos disponíveis.",
-addbot:"Adicionar bot à sua sala",roomdesc:"Digite o código da sala ou cole o link completo do IMVU.",
-roomcode:"# Código da sala",roomlink:"🔗 Link completo",connect:"🚀 Conectar sala",
-roomhint:"Aceita códigos e links de salas do IMVU.",roomnote:"A conexão será ativada quando o serviço do bot estiver integrado.",
-ourgames:"🎮 Nossos jogos",gamesdesc:"Diversão e atividades para compartilhar na sua sala.",
-trivia:"Quiz",triviadesc:"Teste seus conhecimentos com perguntas variadas.",
-emojis:"Adivinhe o emoji",emojidesc:"Descubra palavras e situações usando emojis.",
-riddles:"Charadas",riddlesdesc:"Resolva enigmas e mostre sua habilidade.",
-dice:"Dados",dicedesc:"Resultados aleatórios e atividades divertidas.",
-challenges:"Desafios",challengesdesc:"Participe de desafios divertidos para todos.",
-ranking:"Ranking",rankingdesc:"Consulte os pontos e posições dos jogadores.",
-botcommands:"⌘ Comandos do bot",commandsdesc:"Recursos de boas-vindas, jogos e entretenimento.",
-c_help:"Ver ajuda e comandos.",c_welcome:"Consultar a mensagem de boas-vindas.",
-c_trivia:"Iniciar uma rodada de perguntas.",c_emojis:"Jogar para adivinhar emojis.",
-c_riddles:"Resolver uma charada.",c_bottle:"Iniciar uma dinâmica de perguntas e desafios.",
-c_dice:"Jogar os dados.",c_who:"Escolher alguém aleatoriamente.",
-c_number:"Jogar para adivinhar um número.",c_luck:"Experimentar uma dinâmica de sorte.",
-c_ranking:"Consultar a classificação.",
-availablelanguages:"🌐 Idiomas disponíveis",choose:"Selecione um idioma para alterar os textos do site.",
-botstatus:"📡 Estado do projeto",development:"Bot em desenvolvimento",
-statusdesc:"O site está publicado. A conexão e as funções do bot serão ativadas após a integração.",
-needhelp:"🎧 Precisa de ajuda?",contactdesc:"Para dúvidas sobre o KAI BOT, entre em contato pelo Discord.",
-copyuser:"📋 Copiar usuário",rights:"Todos os direitos reservados.",community:"Feito para a comunidade IMVU ❤️"
+navHome:"Início",navAbout:"Sobre KAI",navGames:"Jogos",navCommands:"Comandos",navStatus:"Status",navHelp:"Ajuda",
+heroEyebrow:"SISTEMA OFICIAL",heroText:"Seu companheiro de entretenimento para IMVU. Jogos, diversão e momentos inesquecíveis.",explore:"Explorar KAI",addFriend:"Adicionar como amigo",aboutTitle:"Conheça KAI",
+aboutText:"Um bot criado para levar entretenimento e diversão às salas do IMVU.",robotHello:"Olá! Eu sou KAI BOT.",robotText:"Estou aqui para explicar este site. Explore as seções, descubra os jogos e conheça meus comandos.",
+feature1:"Entretenimento",feature1Text:"Jogos e atividades para compartilhar.",feature2:"Diversão",feature2Text:"Momentos para aproveitar com outros usuários.",feature3:"Simplicidade",feature3Text:"Comandos fáceis de lembrar e usar.",
+gamesTitle:"Área de jogos",gamesIntro:"Descubra as atividades do KAI BOT.",game1:"Trivia",game1Text:"Teste seus conhecimentos.",game2:"Enigmas",game2Text:"Resolva perguntas e charadas.",game3:"Dados",game3Text:"Deixe a sorte decidir.",game4:"Garrafa",game4Text:"Uma atividade de perguntas e desafios divertidos.",game5:"Quem?",game5Text:"Descubra quem combina com cada pergunta.",game6:"Ranking",game6Text:"Veja as posições dos participantes.",game7:"Número",game7Text:"Tente a sorte com números.",game8:"Emojis",game8Text:"Desafios divertidos com emojis.",
+commandsTitle:"Comandos do KAI",commandsIntro:"Consulte os comandos disponíveis no sistema.",cmd1:"Mostrar ajuda e comandos.",cmd2:"Iniciar trivia.",cmd3:"Enviar um enigma.",cmd4:"Jogar os dados.",cmd5:"Iniciar o jogo da garrafa.",cmd6:"Iniciar uma dinâmica de quem.",cmd7:"Jogar com números.",cmd8:"Tentar a sorte.",cmd9:"Consultar o ranking.",commandNote:"Os comandos são informativos e precisam ser configurados no bot para funcionar.",
+languageTitle:"Seu idioma, sua experiência",languageText:"Altere o idioma da página no seletor acima.",statusTitle:"Status do sistema",webStatus:"Página disponível",statusNote:"O status de conexão do bot no IMVU não é verificado por esta página.",
+helpTitle:"Central de ajuda",helpText:"Tem alguma dúvida ou precisa de ajuda com KAI BOT?",contactTitle:"Contato",contactText:"Você pode entrar em contato com o administrador.",
+friendTitle:"Adicionar bot como amigo",friendText:"Visite o perfil oficial do KAI BOT no IMVU e envie uma solicitação de amizade.",friendButton:"Visitar perfil do KAI BOT",
+discordText:"Participe da nossa comunidade e acompanhe as novidades.",discordButton:"Entrar no Discord",footerText:"Todos os direitos reservados.",footerNote:"Projeto independente de entretenimento para IMVU."
 },
 fr:{
-home:"Accueil",about:"À propos de KAI",games:"Jeux",commands:"Commandes",languages:"Langues",status:"État",help:"Aide",
-welcome:"BIENVENUE SUR",tagline:"Votre bot IMVU préféré",
-intro:"Jouez, connectez-vous et profitez d'une expérience unique. Accueil, jeux et divertissement pour animer votre salon.",
-explore:"🎮 Découvrir les jeux",seecommands:"⌘ Voir les commandes",hello:"Salut ! Je suis KAI. On joue ?",
-what:"Qu'est-ce que KAI BOT ?",abouttext:"KAI BOT est un bot de divertissement pour IMVU, conçu pour animer les salons avec des accueils, des jeux et des activités amusantes.",
-mascottitle:"Votre compagnon de salon !",mascottext:"KAI est la mascotte du projet. Il vous guide sur le site et vous présente les fonctions et jeux disponibles.",
-addbot:"Ajouter le bot à votre salon",roomdesc:"Saisissez le code de votre salon ou collez le lien IMVU complet.",
-roomcode:"# Code du salon",roomlink:"🔗 Lien complet",connect:"🚀 Connecter le salon",
-roomhint:"Accepte les codes et liens des salons IMVU.",roomnote:"La connexion sera activée lorsque le service du bot sera intégré.",
-ourgames:"🎮 Nos jeux",gamesdesc:"Des jeux et activités à partager dans votre salon.",
-trivia:"Quiz",triviadesc:"Testez vos connaissances avec des questions variées.",
-emojis:"Devinez l'emoji",emojidesc:"Déchiffrez des mots et situations avec des emojis.",
-riddles:"Devinettes",riddlesdesc:"Résolvez des énigmes et montrez votre talent.",
-dice:"Dés",dicedesc:"Résultats aléatoires et activités amusantes.",
-challenges:"Défis",challengesdesc:"Participez à des défis amusants pour tous.",
-ranking:"Classement",rankingdesc:"Consultez les points et positions des joueurs.",
-botcommands:"⌘ Commandes du bot",commandsdesc:"Fonctions d'accueil, jeux et divertissement.",
-c_help:"Voir l'aide et les commandes.",c_welcome:"Consulter le message d'accueil.",
-c_trivia:"Lancer une série de questions.",c_emojis:"Jouer à deviner les emojis.",
-c_riddles:"Résoudre une devinette.",c_bottle:"Lancer un jeu de questions et défis.",
-c_dice:"Lancer les dés.",c_who:"Choisir quelqu'un au hasard.",
-c_number:"Deviner un nombre.",c_luck:"Essayer une activité de chance.",
-c_ranking:"Consulter le classement.",
-availablelanguages:"🌐 Langues disponibles",choose:"Choisissez une langue pour modifier le texte du site.",
-botstatus:"📡 État du projet",development:"Bot en développement",
-statusdesc:"Le site est publié. La connexion et les fonctions du bot seront activées après l'intégration.",
-needhelp:"🎧 Besoin d'aide ?",contactdesc:"Pour toute question sur KAI BOT, contactez le responsable sur Discord.",
-copyuser:"📋 Copier le pseudo",rights:"Tous droits réservés.",community:"Créé pour la communauté IMVU ❤️"
+navHome:"Accueil",navAbout:"À propos",navGames:"Jeux",navCommands:"Commandes",navStatus:"Statut",navHelp:"Aide",
+heroEyebrow:"SYSTÈME OFFICIEL",heroText:"Votre compagnon de divertissement pour IMVU. Jeux, plaisir et moments inoubliables.",explore:"Explorer KAI",addFriend:"Ajouter comme ami",aboutTitle:"Découvrez KAI",
+aboutText:"Un bot conçu pour apporter du divertissement aux salons IMVU.",robotHello:"Bonjour ! Je suis KAI BOT.",robotText:"Je suis ici pour vous expliquer ce site. Explorez les sections, découvrez les jeux et mes commandes.",
+feature1:"Divertissement",feature1Text:"Des jeux et activités à partager.",feature2:"Amusement",feature2Text:"Des moments agréables avec les autres.",feature3:"Simplicité",feature3Text:"Des commandes faciles à retenir.",
+gamesTitle:"Zone de jeux",gamesIntro:"Découvrez les activités de KAI BOT.",game1:"Quiz",game1Text:"Testez vos connaissances.",game2:"Énigmes",game2Text:"Résolvez des devinettes.",game3:"Dés",game3Text:"Laissez le hasard décider.",game4:"La bouteille",game4Text:"Un jeu de questions et de défis amusants.",game5:"Qui ?",game5Text:"Découvrez qui correspond à chaque question.",game6:"Classement",game6Text:"Consultez le classement des participants.",game7:"Nombre",game7Text:"Tentez votre chance avec les nombres.",game8:"Emojis",game8Text:"Des défis amusants avec des emojis.",
+commandsTitle:"Commandes KAI",commandsIntro:"Consultez les commandes disponibles.",cmd1:"Afficher l'aide et les commandes.",cmd2:"Démarrer un quiz.",cmd3:"Proposer une énigme.",cmd4:"Lancer les dés.",cmd5:"Démarrer le jeu de la bouteille.",cmd6:"Démarrer un jeu Qui.",cmd7:"Jouer avec les nombres.",cmd8:"Tenter sa chance.",cmd9:"Consulter le classement.",commandNote:"Ces commandes sont informatives et doivent être configurées dans le bot.",
+languageTitle:"Votre langue, votre expérience",languageText:"Changez la langue avec le sélecteur ci-dessus.",statusTitle:"État du système",webStatus:"Site disponible",statusNote:"La connexion du bot à IMVU n'est pas vérifiée par cette page.",
+helpTitle:"Centre d'aide",helpText:"Une question ou besoin d'aide avec KAI BOT ?",contactTitle:"Contact",contactText:"Vous pouvez contacter l'administrateur.",
+friendTitle:"Ajouter le bot comme ami",friendText:"Visitez le profil officiel de KAI BOT sur IMVU et envoyez une demande d'ami.",friendButton:"Visiter le profil KAI BOT",
+discordText:"Rejoignez notre communauté et suivez les nouveautés.",discordButton:"Rejoindre Discord",footerText:"Tous droits réservés.",footerNote:"Projet indépendant de divertissement pour IMVU."
 },
 de:{
-home:"Start",about:"Über KAI",games:"Spiele",commands:"Befehle",languages:"Sprachen",status:"Status",help:"Hilfe",
-welcome:"WILLKOMMEN BEI",tagline:"Dein Lieblings-IMVU-Bot",
-intro:"Spiele, verbinde dich und erlebe etwas Besonderes. Begrüßungen, Spiele und Unterhaltung für deinen Raum.",
-explore:"🎮 Spiele entdecken",seecommands:"⌘ Befehle ansehen",hello:"Hallo! Ich bin KAI. Bereit zum Spielen?",
-what:"Was ist KAI BOT?",abouttext:"KAI BOT ist ein Unterhaltungsbot für IMVU, der Räume mit Begrüßungen, Spielen und lustigen Aktivitäten belebt.",
-mascottitle:"Dein Begleiter im Raum!",mascottext:"KAI ist das Maskottchen des Projekts und zeigt dir die Website und ihre verfügbaren Funktionen.",
-addbot:"Bot zum Raum hinzufügen",roomdesc:"Gib deinen Raumcode ein oder füge den vollständigen IMVU-Link ein.",
-roomcode:"# Raumcode",roomlink:"🔗 Vollständiger Link",connect:"🚀 Raum verbinden",
-roomhint:"Akzeptiert IMVU-Raumcodes und Links.",roomnote:"Die Verbindung wird aktiviert, sobald der Bot-Dienst integriert ist.",
-ourgames:"🎮 Unsere Spiele",gamesdesc:"Spaß und Aktivitäten für deinen Raum.",
-trivia:"Quiz",triviadesc:"Teste dein Wissen mit abwechslungsreichen Fragen.",
-emojis:"Emoji erraten",emojidesc:"Errate Wörter und Situationen anhand von Emojis.",
-riddles:"Rätsel",riddlesdesc:"Löse Rätsel und zeige dein Können.",
-dice:"Würfel",dicedesc:"Zufällige Ergebnisse und lustige Aktivitäten.",
-challenges:"Herausforderungen",challengesdesc:"Nimm an unterhaltsamen Aufgaben für alle teil.",
-ranking:"Rangliste",rankingdesc:"Sieh dir Punkte und Spielerpositionen an.",
-botcommands:"⌘ Bot-Befehle",commandsdesc:"Begrüßungs-, Spiel- und Unterhaltungsfunktionen.",
-c_help:"Hilfe und Befehle anzeigen.",c_welcome:"Willkommensnachricht ansehen.",
-c_trivia:"Eine Fragerunde starten.",c_emojis:"Emoji-Rätsel spielen.",
-c_riddles:"Ein Rätsel lösen.",c_bottle:"Fragen und Aufgaben starten.",
-c_dice:"Würfeln.",c_who:"Jemanden zufällig auswählen.",
-c_number:"Eine Zahl erraten.",c_luck:"Ein Glücksspiel ausprobieren.",
-c_ranking:"Rangliste ansehen.",
-availablelanguages:"🌐 Verfügbare Sprachen",choose:"Wähle eine Sprache für die Website.",
-botstatus:"📡 Projektstatus",development:"Bot in Entwicklung",
-statusdesc:"Die Website ist veröffentlicht. Die Bot-Verbindung und Funktionen werden nach der Integration aktiviert.",
-needhelp:"🎧 Brauchst du Hilfe?",contactdesc:"Bei Fragen zu KAI BOT kannst du den Verantwortlichen über Discord kontaktieren.",
-copyuser:"📋 Benutzernamen kopieren",rights:"Alle Rechte vorbehalten.",community:"Für die IMVU-Community erstellt ❤️"
+navHome:"Start",navAbout:"Über KAI",navGames:"Spiele",navCommands:"Befehle",navStatus:"Status",navHelp:"Hilfe",
+heroEyebrow:"OFFIZIELLES SYSTEM",heroText:"Dein Unterhaltungspartner für IMVU. Spiele, Spaß und unvergessliche Momente.",explore:"KAI entdecken",addFriend:"Als Freund hinzufügen",aboutTitle:"Lerne KAI kennen",
+aboutText:"Ein Bot für Unterhaltung und Spaß in IMVU-Räumen.",robotHello:"Hallo! Ich bin KAI BOT.",robotText:"Ich erkläre dir diese Website. Entdecke die Bereiche, Spiele und meine Befehle.",
+feature1:"Unterhaltung",feature1Text:"Spiele und Aktivitäten zum Teilen.",feature2:"Spaß",feature2Text:"Schöne Momente mit anderen Nutzern.",feature3:"Einfachheit",feature3Text:"Leicht zu merkende Befehle.",
+gamesTitle:"Spielebereich",gamesIntro:"Entdecke die Aktivitäten von KAI BOT.",game1:"Quiz",game1Text:"Teste dein Wissen.",game2:"Rätsel",game2Text:"Löse Fragen und Rätsel.",game3:"Würfel",game3Text:"Lass den Zufall entscheiden.",game4:"Flaschenspiel",game4Text:"Ein Spiel mit Fragen und lustigen Aufgaben.",game5:"Wer?",game5Text:"Finde heraus, wer zu einer Frage passt.",game6:"Rangliste",game6Text:"Sieh dir die Teilnehmer-Rangliste an.",game7:"Zahl",game7Text:"Versuche dein Glück mit Zahlen.",game8:"Emojis",game8Text:"Lustige Emoji-Aufgaben.",
+commandsTitle:"KAI-Befehle",commandsIntro:"Sieh dir die verfügbaren Befehle an.",cmd1:"Hilfe und Befehle anzeigen.",cmd2:"Quiz starten.",cmd3:"Ein Rätsel stellen.",cmd4:"Würfeln.",cmd5:"Flaschenspiel starten.",cmd6:"Ein Wer-Spiel starten.",cmd7:"Mit Zahlen spielen.",cmd8:"Versuche dein Glück.",cmd9:"Rangliste anzeigen.",commandNote:"Diese Befehle dienen zur Information und müssen im Bot eingerichtet werden.",
+languageTitle:"Deine Sprache, dein Erlebnis",languageText:"Ändere die Seitensprache oben.",statusTitle:"Systemstatus",webStatus:"Website verfügbar",statusNote:"Die IMVU-Verbindung des Bots wird von dieser Seite nicht überprüft.",
+helpTitle:"Hilfezentrum",helpText:"Hast du Fragen oder brauchst du Hilfe mit KAI BOT?",contactTitle:"Kontakt",contactText:"Du kannst den Administrator kontaktieren.",
+friendTitle:"Bot als Freund hinzufügen",friendText:"Besuche das offizielle IMVU-Profil von KAI BOT und sende eine Freundschaftsanfrage.",friendButton:"KAI-BOT-Profil besuchen",
+discordText:"Tritt unserer Community bei und bleib auf dem Laufenden.",discordButton:"Discord beitreten",footerText:"Alle Rechte vorbehalten.",footerNote:"Unabhängiges Unterhaltungsprojekt für IMVU."
 },
 it:{
-home:"Home",about:"Info su KAI",games:"Giochi",commands:"Comandi",languages:"Lingue",status:"Stato",help:"Aiuto",
-welcome:"BENVENUTO SU",tagline:"Il tuo bot IMVU preferito",
-intro:"Gioca, connettiti e vivi un'esperienza unica. Benvenuti, giochi e divertimento per dare vita alla tua stanza.",
-explore:"🎮 Esplora i giochi",seecommands:"⌘ Vedi i comandi",hello:"Ciao! Sono KAI. Pronti a giocare?",
-what:"Cos'è KAI BOT?",abouttext:"KAI BOT è un bot di intrattenimento per IMVU, creato per animare le stanze con benvenuti, giochi e attività divertenti.",
-mascottitle:"Il tuo compagno di stanza!",mascottext:"KAI è la mascotte del progetto e ti guida alla scoperta del sito e delle sue funzioni.",
-addbot:"Aggiungi il bot alla tua stanza",roomdesc:"Inserisci il codice della stanza o incolla il link IMVU completo.",
-roomcode:"# Codice stanza",roomlink:"🔗 Link completo",connect:"🚀 Connetti stanza",
-roomhint:"Accetta codici e link delle stanze IMVU.",roomnote:"La connessione sarà attivata quando il servizio del bot sarà integrato.",
-ourgames:"🎮 I nostri giochi",gamesdesc:"Giochi e attività divertenti da condividere nella tua stanza.",
-trivia:"Quiz",triviadesc:"Metti alla prova le tue conoscenze con domande varie.",
-emojis:"Indovina l'emoji",emojidesc:"Indovina parole e situazioni usando gli emoji.",
-riddles:"Indovinelli",riddlesdesc:"Risolvi enigmi e dimostra la tua abilità.",
-dice:"Dadi",dicedesc:"Risultati casuali e attività divertenti.",
-challenges:"Sfide",challengesdesc:"Partecipa a sfide divertenti per tutti.",
-ranking:"Classifica",rankingdesc:"Consulta i punti e le posizioni dei giocatori.",
-botcommands:"⌘ Comandi del bot",commandsdesc:"Funzioni di benvenuto, giochi e intrattenimento.",
-c_help:"Visualizza aiuto e comandi.",c_welcome:"Consulta il messaggio di benvenuto.",
-c_trivia:"Inizia un turno di domande.",c_emojis:"Gioca a indovinare gli emoji.",
-c_riddles:"Risolvi un indovinello.",c_bottle:"Avvia un gioco di domande e sfide.",
-c_dice:"Lancia i dadi.",c_who:"Scegli qualcuno a caso.",
-c_number:"Indovina un numero.",c_luck:"Prova un'attività di fortuna.",
-c_ranking:"Consulta la classifica.",
-availablelanguages:"🌐 Lingue disponibili",choose:"Seleziona una lingua per cambiare i testi del sito.",
-botstatus:"📡 Stato del progetto",development:"Bot in sviluppo",
-statusdesc:"Il sito è pubblicato. La connessione e le funzioni del bot saranno attivate dopo l'integrazione.",
-needhelp:"🎧 Hai bisogno di aiuto?",contactdesc:"Per domande su KAI BOT, contatta il responsabile su Discord.",
-copyuser:"📋 Copia utente",rights:"Tutti i diritti riservati.",community:"Creato per la community IMVU ❤️"
+navHome:"Home",navAbout:"Chi è KAI",navGames:"Giochi",navCommands:"Comandi",navStatus:"Stato",navHelp:"Aiuto",
+heroEyebrow:"SISTEMA UFFICIALE",heroText:"Il tuo compagno di intrattenimento per IMVU. Giochi, divertimento e momenti indimenticabili.",explore:"Esplora KAI",addFriend:"Aggiungi come amico",aboutTitle:"Scopri KAI",
+aboutText:"Un bot creato per portare intrattenimento e divertimento nelle stanze IMVU.",robotHello:"Ciao! Sono KAI BOT.",robotText:"Sono qui per spiegarti questo sito. Esplora le sezioni, scopri i giochi e i miei comandi.",
+feature1:"Intrattenimento",feature1Text:"Giochi e attività da condividere.",feature2:"Divertimento",feature2Text:"Momenti piacevoli con altri utenti.",feature3:"Semplicità",feature3Text:"Comandi facili da ricordare e usare.",
+gamesTitle:"Area giochi",gamesIntro:"Scopri le attività di KAI BOT.",game1:"Trivia",game1Text:"Metti alla prova le tue conoscenze.",game2:"Indovinelli",game2Text:"Risolvi domande e rompicapi.",game3:"Dadi",game3Text:"Lascia decidere al caso.",game4:"La bottiglia",game4Text:"Un gioco di domande e sfide divertenti.",game5:"Chi?",game5Text:"Scopri chi corrisponde a ogni domanda.",game6:"Classifica",game6Text:"Scopri le posizioni dei partecipanti.",game7:"Numero",game7Text:"Tenta la fortuna con i numeri.",game8:"Emoji",game8Text:"Divertenti sfide con emoji.",
+commandsTitle:"Comandi KAI",commandsIntro:"Consulta i comandi disponibili nel sistema.",cmd1:"Mostra aiuto e comandi.",cmd2:"Avvia una trivia.",cmd3:"Proponi un indovinello.",cmd4:"Lancia i dadi.",cmd5:"Avvia il gioco della bottiglia.",cmd6:"Avvia un gioco Chi.",cmd7:"Gioca con i numeri.",cmd8:"Tenta la fortuna.",cmd9:"Consulta la classifica.",commandNote:"Questi comandi sono informativi e devono essere configurati nel bot per funzionare.",
+languageTitle:"La tua lingua, la tua esperienza",languageText:"Cambia la lingua della pagina dal selettore in alto.",statusTitle:"Stato del sistema",webStatus:"Sito disponibile",statusNote:"La connessione del bot a IMVU non viene verificata da questa pagina.",
+helpTitle:"Centro assistenza",helpText:"Hai domande o hai bisogno di aiuto con KAI BOT?",contactTitle:"Contatto",contactText:"Puoi contattare l'amministratore.",
+friendTitle:"Aggiungi il bot come amico",friendText:"Visita il profilo ufficiale di KAI BOT su IMVU e invia una richiesta di amicizia.",friendButton:"Visita il profilo KAI BOT",
+discordText:"Unisciti alla nostra community e resta aggiornato.",discordButton:"Unisciti a Discord",footerText:"Tutti i diritti riservati.",footerNote:"Progetto indipendente di intrattenimento per IMVU."
 }
 };
 
-let currentLang="es";
-function setLanguage(lang){
- currentLang=lang;
- const words=translations[lang]||translations.es;
- document.documentElement.lang=lang;
- document.querySelectorAll("[data-i]").forEach(el=>{
-  const key=el.dataset.i;
-  if(words[key])el.textContent=words[key];
- });
- document.getElementById("languageSelect").value=lang;
- document.querySelectorAll(".lang").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));
- document.getElementById("roomInput").placeholder=lang==="en"?"Example: 383447211-1":lang==="pt"?"Ex.: 383447211-1":"Ej: 383447211-1";
- document.getElementById("commandSearch").placeholder=lang==="en"?"🔎 Search commands...":"🔎 Buscar un comando...";
-}
-document.getElementById("languageSelect").addEventListener("change",e=>setLanguage(e.target.value));
-document.querySelectorAll(".lang").forEach(b=>b.addEventListener("click",()=>setLanguage(b.dataset.lang)));
-
-document.getElementById("menuBtn").addEventListener("click",()=>{
- document.getElementById("nav").classList.toggle("open");
-});
-document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>{
- document.getElementById("nav").classList.remove("open");
-}));
-
-let inputMode="code";
-const codeTab=document.getElementById("codeTab");
-const linkTab=document.getElementById("linkTab");
-codeTab.addEventListener("click",()=>{
- inputMode="code";codeTab.classList.add("active");linkTab.classList.remove("active");
- document.getElementById("roomInput").placeholder="Ej: 383447211-1";
-});
-linkTab.addEventListener("click",()=>{
- inputMode="link";linkTab.classList.add("active");codeTab.classList.remove("active");
- document.getElementById("roomInput").placeholder="https://go.imvu.com/chat/room-383447211-28";
-});
-document.getElementById("connectBtn").addEventListener("click",()=>{
- const raw=document.getElementById("roomInput").value.trim();
- const result=document.getElementById("roomResult");
- if(!raw){
-  result.textContent=currentLang==="en"?"Please enter a room code or link.":"Escribe el código o enlace de tu sala.";
-  return;
- }
- let match=raw.match(/room-(\d+)(?:-(\d+))?/i);
- if(!match)match=raw.match(/^(\d+)-(\d+)$/);
- if(!match){
-  result.textContent=currentLang==="en"?"That code or link doesn't look valid.":"Ese código o enlace no parece válido. Revísalo.";
-  return;
- }
- const roomId=match[1];
- const normalized=roomId+"-1";
- result.textContent=(currentLang==="en"?"Room code detected: ":"Código de sala detectado: ")+normalized+
-  (currentLang==="en"?" — live bot connection is not enabled yet.":" — la conexión real del bot todavía no está habilitada.");
-});
-
-document.getElementById("commandSearch").addEventListener("input",e=>{
- const term=e.target.value.toLowerCase();
- document.querySelectorAll(".command").forEach(item=>{
-  item.style.display=item.textContent.toLowerCase().includes(term)?"flex":"none";
- });
-});
-
-document.getElementById("copyDiscord").addEventListener("click",async()=>{
- const btn=document.getElementById("copyDiscord");
- try{
-  await navigator.clipboard.writeText("luis.vu34");
-  btn.textContent=currentLang==="en"?"Copied!":"¡Copiado!";
- }catch(e){
-  btn.textContent="Discord: luis.vu34";
- }
+const languageSelect=document.getElementById("language");
+languageSelect.addEventListener("change",()=>{
+  const selected=translations[languageSelect.value]||translations.es;
+  document.querySelectorAll("[data-i]").forEach(element=>{
+    const key=element.getAttribute("data-i");
+    if(selected[key]) element.textContent=selected[key];
+  });
+  document.documentElement.lang=languageSelect.value;
 });
 </script>
 </body>
